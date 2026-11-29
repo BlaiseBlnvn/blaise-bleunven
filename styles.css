@@ -202,7 +202,7 @@ a {
 .hero-photo {
     height: 520px;
     position: relative;
-    background: #d8ded8;
+    background: transparent;
     overflow: hidden;
     border-radius: 3px
 }
