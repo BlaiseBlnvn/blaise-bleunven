@@ -810,3 +810,34 @@ a {
         gap: 5px;
     }
 }
+
+.patent-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.patent-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+}
+
+.patent-list a span {
+    color: var(--accent-dark);
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.patent-all {
+    display: inline-block;
+    margin: 8px 0 55px;
+    font-size: 12px;
+    font-weight: 700;
+}
