@@ -752,3 +752,61 @@ a {
     border-radius: 6px;
     margin-bottom: 18px;
 }
+
+
+.about-patents {
+    padding: 55px 0;
+    border-top: 1px solid var(--line);
+}
+
+.about-patents h2 {
+    font: 700 30px/1.2 Manrope, sans-serif;
+    letter-spacing: -.035em;
+    margin: 12px 0 15px;
+}
+
+.about-patents > p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.patent-list {
+    border-top: 1px solid var(--line);
+}
+
+.patent-list a {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+}
+
+.patent-list a span:last-child {
+    color: var(--accent-dark);
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.patent-list a:hover,
+.patent-all:hover {
+    color: var(--accent-dark);
+}
+
+.patent-all {
+    display: inline-block;
+    margin-top: 24px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+@media(max-width: 480px) {
+    .patent-list a {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
